@@ -1,0 +1,38 @@
+[
+  {
+    "id": "html",
+    "title": "Introducción a HTML",
+    "category": "Programación",
+    "level": "Básico",
+    "image": "assets/img/curso-html.jpg",
+    "alt": "Imagen del curso Introducción a HTML",
+    "url": "curso-introduccion-html.html"
+  },
+  {
+    "id": "css",
+    "title": "Fundamentos de CSS",
+    "category": "Diseño",
+    "level": "Intermedio",
+    "image": "assets/img/curso-css.jpg",
+    "alt": "Imagen del curso Fundamentos de CSS",
+    "url": "curso-css-fundamentos.html"
+  },
+  {
+    "id": "js",
+    "title": "JavaScript: Iniciación",
+    "category": "Programación",
+    "level": "Intermedio",
+    "image": "assets/img/curso-js.jpg",
+    "alt": "Imagen del curso JavaScript: Iniciación",
+    "url": "curso-javascript-iniciacion.html"
+  },
+  {
+    "id": "gestion",
+    "title": "Gestión de Proyectos: Bases",
+    "category": "Empresa",
+    "level": "Básico",
+    "image": "assets/img/curso-python.jpg",
+    "alt": "Imagen del curso Gestión de Proyectos: Bases",
+    "url": "curso-gestion-proyectos.html"
+  }
+]

@@ -1,0 +1,185 @@
+:root {
+  --ink: #1b1b1b;
+  --muted: #5f6368;
+  --brand: #18484b;
+  --accent: #d1643a;
+  --paper: #f7f2ec;
+  --panel: #ffffff;
+  --stroke: #e2d6c8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: var(--ink);
+  background: radial-gradient(circle at top, #fff8f1 0%, var(--paper) 55%, #efe6db 100%);
+  font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  padding-top: 76px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "Playfair Display", "Times New Roman", serif;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+main.content {
+  font-size: 1rem;
+}
+
+body.text-size-sm main.content {
+  font-size: 0.93rem;
+}
+
+body.text-size-lg main.content {
+  font-size: 1.12rem;
+}
+
+.navbar {
+  background: var(--brand);
+  box-shadow: 0 10px 30px rgba(9, 26, 28, 0.2);
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand,
+.navbar .navbar-toggler {
+  color: #fff;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: #fff;
+}
+
+.navbar .nav-link.active {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+}
+
+.navbar-brand img {
+  height: 42px;
+  width: auto;
+}
+
+.hero-banner {
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 16px 30px rgba(23, 33, 31, 0.12);
+}
+
+.hero-banner img {
+  height: 360px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.section-title {
+  letter-spacing: 0.02em;
+}
+
+.card {
+  border-radius: 18px;
+  border: 1px solid var(--stroke);
+  box-shadow: 0 14px 22px rgba(23, 33, 31, 0.1);
+}
+
+.card .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card.blog-card .card-img-top {
+  height: 160px;
+}
+
+.read-more-extra {
+  display: none;
+}
+
+.filter-panel {
+  background: var(--panel);
+  border: 1px solid var(--stroke);
+  border-radius: 20px;
+  box-shadow: 0 12px 20px rgba(23, 33, 31, 0.08);
+}
+
+.course-grid {
+  min-height: 240px;
+}
+
+.course-detail-card img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.table thead th {
+  cursor: pointer;
+}
+
+.table thead th.sort-active {
+  color: var(--accent);
+}
+
+.table.table-teachers {
+  width: 80%;
+  margin: 0 auto;
+}
+
+footer.site-footer {
+  background: #122d2f;
+  color: #e9e4db;
+}
+
+footer.site-footer a {
+  color: #f7c9b3;
+  text-decoration: none;
+}
+
+footer.site-footer a:hover {
+  color: #ffffff;
+}
+
+.footer-meta {
+  font-size: 0.95rem;
+  color: #d9d1c5;
+}
+
+.form-hint {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.message-counter {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+@media (max-width: 991px) {
+  body {
+    padding-top: 72px;
+  }
+
+  .hero-banner img {
+    height: 260px;
+  }
+}
+
+@media (max-width: 575px) {
+  .navbar .nav-link.active {
+    border-radius: 12px;
+  }
+
+  .hero-banner img {
+    height: 220px;
+  }
+}
